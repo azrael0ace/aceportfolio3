@@ -1,0 +1,43 @@
+:root {
+  /* Blackout palette: near-black base, hot red, sand gold as the one quiet secondary */
+  --bg: #0a0a0b;
+  --bg-deep: #050506;
+  --panel: #121214;
+  --panel-2: #1a1a1d;
+  --border: #2d2d31;
+  --border-soft: #1f1f23;
+
+  --text: #f3f1ee;
+  --muted: #a4a2a2;
+  --dim: #8a888e;
+
+  --accent: #ff1f2e;
+  --accent-deep: #a80f1b;
+  --accent-band: #cf0f1c; /* solid red bands that carry white text */
+  --accent-soft: rgba(255, 31, 46, 0.14);
+  --sand: #c9b074; /* secondary label colour taken from the Born to Burn reference */
+
+  --font-display: 'Chakra Petch', 'Barlow Condensed', 'Arial Narrow', sans-serif;
+  --font-sans: 'IBM Plex Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+
+  --fs-eyebrow: 0.75rem;
+  --fs-body: 1rem;
+  --fs-lead: clamp(1rem, 0.95rem + 0.3vw, 1.125rem);
+  --fs-h2: clamp(2rem, 1.4rem + 2.2vw, 3rem);
+  --fs-h1: clamp(2.6rem, 1.1rem + 5.2vw, 5rem);
+
+  --gutter: clamp(1.25rem, 4vw, 2rem);
+  --max: 1160px;
+  --section-y: clamp(4.5rem, 9vw, 7.5rem);
+  --nav-h: 68px;
+  --radius-sm: 6px;
+
+  /* Chamfered (cut-corner) shapes used across the UI */
+  --cut: 16px;
+  --chamfer: polygon(0 0, calc(100% - var(--cut)) 0, 100% var(--cut), 100% 100%, var(--cut) 100%, 0 calc(100% - var(--cut)));
+
+  --ease: cubic-bezier(0.2, 0.6, 0.2, 1);
+  --t-fast: 160ms;
+  --t-med: 520ms;
+}
